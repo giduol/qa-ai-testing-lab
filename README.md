@@ -20,6 +20,14 @@ sem chave e sem custo.
 | Automação legível para o negócio | Etapa 7 — Robot Framework |
 | CI/CD e observabilidade | Etapa 8 — GitHub Actions + OpenTelemetry |
 
+## Relatório de testes
+
+Exemplo de execução com um teste de RAG expandido: a pergunta, a resposta do modelo e os trechos
+que a busca encontrou. O teste confere se o assistente não confunde a anuidade do cartão Gold com
+a do Platinum, que tem um texto quase igual.
+
+![Relatório de testes: 26 testes aprovados, com a conversa e os trechos de um teste de RAG](docs/imagens/relatorio-testes.png)
+
 ## Roteiro
 
 - [x] **Etapa 1 — Fundamentos** ([guia](docs/etapa-01-fundamentos.md))
